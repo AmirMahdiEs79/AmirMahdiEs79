@@ -5,6 +5,15 @@
 ### Building modern web experiences with React, Next.js & Node.js
 
 <p>
+  <a href="https://t.me/amirmahdies">
+    <img src="https://img.shields.io/badge/Telegram-%40amirmahdies-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:amir.eslami79@yahoo.com">
+    <img src="https://img.shields.io/badge/Email-amir.eslami79%40yahoo.com-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=React+%26+Next.js+Developer;Learning+Node.js%2C+Express+%26+Prisma;PostgreSQL+%26+Backend+Development;Interested+in+Generative+AI+%26+UX" alt="Typing SVG" />
 </p>
 
@@ -13,15 +22,6 @@
     <img src="https://img.shields.io/github/followers/AmirMahdiEs79?label=Followers&style=for-the-badge&logo=github&color=2F81F7" alt="GitHub followers" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=AmirMahdiEs79&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
-</p>
-
-<p>
-  <a href="mailto:amir.eslami79@yahoo.com">
-    <img src="https://img.shields.io/badge/amir.eslami79%40yahoo.com-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://t.me/amirmahdies">
-    <img src="https://img.shields.io/badge/%40amirmahdies-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
 </p>
 
 </div>
