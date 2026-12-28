@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm AmirMahidEs 👋
+# Hi there, I'm Amir Mahdi Eslami 👋
 
 ### Building modern web experiences with React, Next.js & Node.js
 
