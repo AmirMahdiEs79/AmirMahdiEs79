@@ -1,16 +1,84 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AmirMahidEs/AmirMahidEs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm AmirMahidEs 👋
 
-Here are some ideas to get you started:
+### Building modern web experiences with React, Next.js & ASP.NET Core
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=React+%26+Next.js+Developer;ASP.NET+Core+%26+JWT+Authentication;Interested+in+Generative+AI+%26+UX;Building+real-time+web+applications" alt="Typing SVG" />
+</p>
+
+<p>
+  <a href="https://github.com/AmirMahidEs">
+    <img src="https://img.shields.io/github/followers/AmirMahidEs?label=Followers&style=for-the-badge&logo=github&color=2F81F7" alt="GitHub followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=AmirMahidEs&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
+</p>
+
+</div>
+
+---
+
+## About Me
+
+I'm a web developer focused on building clean, responsive, and user-centered web applications.
+
+- 🔭 Currently building projects with **React**, **Next.js**, and **ASP.NET Core**
+- 🔐 Interested in **authentication, JWT, and secure web applications**
+- 🤖 Exploring **Generative AI** and its impact on **UX and web UI development**
+- 📹 Building real-time experiences, including **peer-to-peer video calling**
+- 🌱 Always learning and improving my full-stack development skills
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,vite,redux" alt="Frontend skills" />
+
+### Backend & Services
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,supabase" alt="Backend skills" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Tools" />
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| **[P2P-Video-Call-With-React](https://github.com/AmirMahidEs/P2P-Video-Call-With-React)** | Peer-to-peer video calling with WebRTC, Supabase signaling, invitations, and dashboard/room routing. | React · Vite · WebRTC · Supabase · Tailwind CSS |
+| **[soomak-food](https://github.com/AmirMahidEs/soomak-food)** | Persian RTL food web app with home, product, category, and product-detail pages. | React · Vite · Tailwind CSS · Framer Motion · Redux Toolkit |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AmirMahidEs&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahidEs&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=AmirMahidEs&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+⭐ Feel free to explore my repositories and follow my journey as I build and learn.
+
+</div>
