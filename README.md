@@ -25,7 +25,7 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 - 🔭 Currently building projects with **React** and **Next.js**
 - 🌱 Currently learning **Node.js**, **Express**, **PostgreSQL**, and **Prisma**
-- 🔐 Building a password manager project while learning backend development and authentication
+- 🔐 Building **[Vault](https://github.com/AmirMahidEs/Password-Manager)**, a password manager, while learning backend development and authentication
 - 🤖 Exploring **Generative AI** and its impact on **UX and web UI development**
 - 📹 Building real-time experiences, including **peer-to-peer video calling**
 
@@ -55,6 +55,7 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 | Project | Description | Tech |
 |---|---|---|
+| **[Password-Manager (Vault)](https://github.com/AmirMahidEs/Password-Manager)** | Zero-knowledge-oriented password manager learning project with client-side encryption design, authentication, and security engineering focus. | Node.js · Express · PostgreSQL · Prisma |
 | **[P2P-Video-Call-With-React](https://github.com/AmirMahidEs/P2P-Video-Call-With-React)** | Peer-to-peer video calling with WebRTC, Supabase signaling, invitations, and dashboard/room routing. | React · Vite · WebRTC · Supabase · Tailwind CSS |
 | **[soomak-food](https://github.com/AmirMahidEs/soomak-food)** | Persian RTL food web app with home, product, category, and product-detail pages. | React · Vite · Tailwind CSS · Framer Motion · Redux Toolkit |
 
