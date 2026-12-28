@@ -2,10 +2,10 @@
 
 # Hi there, I'm AmirMahidEs 👋
 
-### Building modern web experiences with React, Next.js & ASP.NET Core
+### Building modern web experiences with React, Next.js & Node.js
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=React+%26+Next.js+Developer;ASP.NET+Core+%26+JWT+Authentication;Interested+in+Generative+AI+%26+UX;Building+real-time+web+applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=React+%26+Next.js+Developer;Learning+Node.js%2C+Express+%26+Prisma;PostgreSQL+%26+Backend+Development;Interested+in+Generative+AI+%26+UX" alt="Typing SVG" />
 </p>
 
 <p>
@@ -23,11 +23,11 @@
 
 I'm a web developer focused on building clean, responsive, and user-centered web applications.
 
-- 🔭 Currently building projects with **React**, **Next.js**, and **ASP.NET Core**
-- 🔐 Interested in **authentication, JWT, and secure web applications**
+- 🔭 Currently building projects with **React** and **Next.js**
+- 🌱 Currently learning **Node.js**, **Express**, **PostgreSQL**, and **Prisma**
+- 🔐 Building a password manager project while learning backend development and authentication
 - 🤖 Exploring **Generative AI** and its impact on **UX and web UI development**
 - 📹 Building real-time experiences, including **peer-to-peer video calling**
-- 🌱 Always learning and improving my full-stack development skills
 
 ---
 
@@ -39,13 +39,13 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,vite,redux" alt="Frontend skills" />
 
-### Backend & Services
+### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,supabase" alt="Backend skills" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,supabase" alt="Backend skills" />
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools" />
 
 </div>
 
