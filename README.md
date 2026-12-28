@@ -9,10 +9,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/amirmahdies-dev">
-    <img src="https://img.shields.io/github/followers/amirmahdies-dev?label=Followers&style=for-the-badge&logo=github&color=2F81F7" alt="GitHub followers" />
+  <a href="https://github.com/AmirMahdiEs79">
+    <img src="https://img.shields.io/github/followers/AmirMahdiEs79?label=Followers&style=for-the-badge&logo=github&color=2F81F7" alt="GitHub followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=amirmahdies-dev&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AmirMahdiEs79&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
@@ -25,7 +25,7 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 - 🔭 Currently building projects with **React** and **Next.js**
 - 🌱 Currently learning **Node.js**, **Express**, **PostgreSQL**, and **Prisma**
-- 🔐 Building **[Vault](https://github.com/amirmahdies-dev/Password-Manager)**, a password manager, while learning backend development and authentication
+- 🔐 Building **[Vault](https://github.com/AmirMahdiEs79/Password-Manager)**, a password manager, while learning backend development and authentication
 - 🤖 Exploring **Generative AI** and its impact on **UX and web UI development**
 - 📹 Building real-time experiences, including **peer-to-peer video calling**
 
@@ -55,9 +55,9 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 | Project | Description | Tech |
 |---|---|---|
-| **[Password-Manager (Vault)](https://github.com/amirmahdies-dev/Password-Manager)** | Zero-knowledge-oriented password manager learning project with client-side encryption design, authentication, and security engineering focus. | Node.js · Express · PostgreSQL · Prisma |
-| **[P2P-Video-Call-With-React](https://github.com/amirmahdies-dev/P2P-Video-Call-With-React)** | Peer-to-peer video calling with WebRTC, Supabase signaling, invitations, and dashboard/room routing. | React · Vite · WebRTC · Supabase · Tailwind CSS |
-| **[soomak-food](https://github.com/amirmahdies-dev/soomak-food)** | Persian RTL food web app with home, product, category, and product-detail pages. | React · Vite · Tailwind CSS · Framer Motion · Redux Toolkit |
+| **[Password-Manager (Vault)](https://github.com/AmirMahdiEs79/Password-Manager)** | Zero-knowledge-oriented password manager learning project with client-side encryption design, authentication, and security engineering focus. | Node.js · Express · PostgreSQL · Prisma |
+| **[P2P-Video-Call-With-React](https://github.com/AmirMahdiEs79/P2P-Video-Call-With-React)** | Peer-to-peer video calling with WebRTC, Supabase signaling, invitations, and dashboard/room routing. | React · Vite · WebRTC · Supabase · Tailwind CSS |
+| **[soomak-food](https://github.com/AmirMahdiEs79/soomak-food)** | Persian RTL food web app with home, product, category, and product-detail pages. | React · Vite · Tailwind CSS · Framer Motion · Redux Toolkit |
 
 ---
 
@@ -65,12 +65,12 @@ I'm a web developer focused on building clean, responsive, and user-centered web
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=amirmahdies-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdies-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AmirMahdiEs79&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiEs79&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com/?user=amirmahdies-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=AmirMahdiEs79&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
