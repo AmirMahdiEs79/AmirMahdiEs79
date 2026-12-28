@@ -15,6 +15,15 @@
   <img src="https://komarev.com/ghpvc/?username=AmirMahdiEs79&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
 </p>
 
+<p>
+  <a href="mailto:amir.eslami79@yahoo.com">
+    <img src="https://img.shields.io/badge/amir.eslami79%40yahoo.com-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://t.me/amirmahdies">
+    <img src="https://img.shields.io/badge/%40amirmahdies-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+</p>
+
 </div>
 
 ---
